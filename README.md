@@ -1,7 +1,7 @@
 # juliatex: Julia inside LaTeX
 
 [![CI](https://github.com/ferrerama/juliaTex/actions/workflows/CI.yml/badge.svg)](https://github.com/ferrerama/juliaTex/actions/workflows/CI.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-orange.svg)](LICENSE)
 [![Julia](https://img.shields.io/badge/Julia-1.10%2B-9558B2?logo=julia)](https://julialang.org)
 
 Write Julia code inside your `.tex` and, when you compile, its results (text, values and plots) end up in the PDF.
@@ -126,4 +126,4 @@ nvim -u ../nvim/init.lua analysis.tex
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Free to use, study and modify for any noncommercial purpose (personal use, research, teaching, nonprofits, government). Selling it, or using it in a commercial product or service, is not allowed without a separate license from the author. See the [PolyForm Noncommercial License 1.0.0](LICENSE).
